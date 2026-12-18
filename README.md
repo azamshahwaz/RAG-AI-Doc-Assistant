@@ -1,6 +1,7 @@
+
 # 🤖 RAG Assistant — AI Document Assistant
 
-An AI-powered **Research & Document Assistant** built with **Python, Streamlit, LangChain, FAISS, Hugging Face Embeddings, and Groq LLMs**.
+An AI-powered **Research and Document Assistant** built using **Python, Streamlit, LangChain, FAISS, Hugging Face Embeddings, and Groq LLMs**.
 
 RAG Assistant allows users to upload and interact with multiple documents, ask questions using text or voice, perform web research, generate AI-powered document analysis reports, manage private conversations, open websites through voice/chat commands, and generate images using natural-language prompts.
 
@@ -10,134 +11,127 @@ RAG Assistant allows users to upload and interact with multiple documents, ask q
 
 ### 📄 1. Multi-Format Document Upload
 
-* Upload and process multiple documents.
-* Supports up to 10 files at a time.
-* Supports:
+- Upload and process multiple documents.
+- Supports up to 10 files at a time.
+- Supports:
+  - PDF
+  - DOC
+  - DOCX
+  - TXT
+  - CSV
+  - XLS
+  - XLSX
+  - PPTX
+- Automatic text extraction.
+- Excel worksheet-level extraction.
+- PowerPoint slide-level extraction.
 
-  * PDF
-  * DOC
-  * DOCX
-  * TXT
-  * CSV
-  * XLS
-  * XLSX
-  * PPTX
-  * PPT
-  * RTF
-  * ODT
-  * Markdown
-  * JSON
-  * HTML
+### 🧠 2. Retrieval-Augmented Generation (RAG)
 
-### 🧠 2. RAG-Based Question Answering
+- Retrieval-Augmented Generation architecture.
+- Automatic document text extraction.
+- Intelligent text chunking.
+- Hugging Face sentence-transformer embeddings.
+- FAISS vector database.
+- Semantic similarity-based retrieval.
+- Context-aware answers using Groq LLM.
+- Answers grounded in uploaded document content.
 
-* Retrieval-Augmented Generation (RAG).
-* Automatic document text extraction.
-* Intelligent text chunking.
-* Hugging Face sentence-transformer embeddings.
-* FAISS vector database.
-* Semantic similarity-based retrieval.
-* Context-aware answers using Groq LLM.
-* Answers grounded in uploaded document content.
+### 🔎 3. Intelligent Query Processing
 
-### 🔎 3. Intelligent Query Routing
-
-Automatically determines the best source for answering a question:
-
-* 📄 Document Search
-* 🌐 Web Search
-* 🔄 Document + Web Search
-* 🤖 Direct LLM response when retrieval is not required
-
-This allows the assistant to decide whether a question should be answered from uploaded documents, external web information, or both.
+- Searches uploaded documents using FAISS.
+- Retrieves relevant document chunks.
+- Generates context-aware answers using Groq.
+- Uses web search when required information is unavailable in uploaded documents.
+- Supports document-based and web-based question answering.
 
 ### 🌐 4. Web Search & Research
 
-* Web search using DuckDuckGo/DDGS.
-* Research current and general information.
-* Searches the web when required information is not available in uploaded documents.
-* Combines web results with document context when required.
-* Provides web-based research responses alongside document-based answers.
+- Web search using Tavily, DuckDuckGo/DDGS, and Wikipedia fallback.
+- Research current and general information.
+- Searches the web when required information is unavailable in uploaded documents.
+- Uses retrieved web information as context for AI-generated responses.
+- Provides web-based research responses alongside document-based answers.
 
 ### 📚 5. Source-Aware Answers
 
-* Displays sources used to generate answers.
-* Provides relevant document references such as:
-
-  * File name
-  * Page number
-  * Slide number
-  * Excel sheet
-* Helps users verify AI-generated responses against the original content.
+- Displays sources used to generate answers.
+- Provides relevant document references:
+  - File name
+  - Page number
+  - Slide number
+  - Excel sheet
+- Helps users verify AI-generated responses against original documents.
 
 ### 📊 6. AI-Powered Document Analysis
 
-Automatically analyzes different types of documents, including:
+Automatically analyzes different types of documents:
 
-* Research Papers
-* Resumes / CVs
-* Project Reports
-* Technical Documentation
-* Datasets
-* Excel / CSV Files
-* Presentations
-* Legal Documents
-* Business Documents
-* Academic Notes
-* Certificates
-* User Manuals
-* General Documents
+- Research Papers
+- Resumes / CVs
+- Project Reports
+- Technical Documentation
+- Datasets
+- Excel / CSV Files
+- Presentations
+- Legal Documents
+- Business Documents
+- Academic Notes
+- Certificates
+- User Manuals
+- General Documents
 
 Features include:
 
-* Automatic document classification.
-* AI-powered summarization.
-* Key information extraction.
-* Structured analysis reports.
-* Document-specific analysis.
-* Downloadable analysis reports.
+- Automatic document classification.
+- AI-powered summarization.
+- Key information extraction.
+- Structured analysis reports.
+- Document-specific analysis.
+- Downloadable analysis reports.
+- Chunk-based analysis for larger documents.
 
 ### 💬 7. Chat & Conversation Management
 
-* Create new conversations.
-* Persistent chat history.
-* Continue previous conversations.
-* User-specific conversations.
-* Recent chat management.
-* Delete conversations.
-* Clear chat history.
-* Persistent conversation storage.
-* Conversation export.
+- Create new conversations.
+- Persistent chat history.
+- Continue previous conversations.
+- User-specific conversations.
+- Recent chat management.
+- Delete conversations.
+- Clear chat history.
+- Persistent conversation storage.
+- Conversation export.
 
 ### 🔐 8. User Authentication & Session Management
 
-* User registration.
-* User login/logout.
-* Gmail-based email validation.
-* Name validation.
-* Strong password validation.
-* Duplicate email prevention.
-* PBKDF2-SHA256 password hashing.
-* Unique random password salts.
-* Secure random session tokens.
-* Persistent login sessions.
-* Session validation.
-* Session expiration.
-* Logout from all devices.
-* Expired session cleanup.
+- User registration.
+- User login/logout.
+- Gmail-based email validation.
+- Name validation.
+- Strong password validation.
+- Duplicate email prevention.
+- PBKDF2-SHA256 password hashing.
+- Unique random password salts.
+- Secure random session tokens.
+- Persistent login sessions.
+- Session validation.
+- Session expiration.
+- Logout from all devices.
+- Expired session cleanup.
 
 ### 🎙️ 9. Voice Assistant
 
-* Voice-based interaction.
-* Speech-to-text using Faster-Whisper.
-* Voice-based document questions.
-* Voice-based web research.
-* Voice command recognition.
-* Noise calibration.
-* Voice Activity Detection (VAD).
-* Speech recognition hallucination filtering.
-* Fuzzy command matching using RapidFuzz.
-* Supports website and application opening commands.
+- Voice-based interaction.
+- Speech-to-text using Faster-Whisper.
+- Voice-based document questions.
+- Voice-based web research.
+- Voice command recognition.
+- Noise calibration.
+- Voice Activity Detection (VAD).
+- Speech recognition hallucination filtering.
+- Fuzzy command matching using RapidFuzz.
+- Supports website and application opening commands.
 
 Example commands:
 
@@ -153,120 +147,117 @@ Open ChatGPT
 
 ### 🌐 10. Website & Application Launcher
 
-Users can open supported websites directly through **voice or chat commands**.
+Users can open supported websites directly through voice or chat commands.
 
 Examples:
 
 ```text
-"Open YouTube"
-"Open Google"
-"Open Gmail"
-"Open GitHub"
-"Open LinkedIn"
-"Open Naukri"
-"Open ChatGPT"
+Open YouTube
+Open Google
+Open Gmail
+Open GitHub
+Open LinkedIn
+Open Naukri
+Open ChatGPT
 ```
-
-The assistant detects the user's intent, identifies the requested website/application, and opens it directly in the browser.
 
 ### 🔊 11. Text-to-Speech
 
-* Converts AI responses into speech.
-* Supports `pyttsx3`.
-* Supports Edge TTS.
-* Cleans Markdown content before speech generation.
-* Provides a more natural voice interaction experience.
-* Enables voice-based responses after AI processing.
+- Converts AI responses into speech.
+- Supports pyttsx3.
+- Supports Edge TTS.
+- Cleans Markdown content before speech generation.
+- Provides voice interaction after AI processing.
 
 ### 🖼️ 12. AI Image Generation
 
-* Generate images from text prompts.
-* OpenAI Image Generation API integration.
-* Supports `gpt-image-1`.
-* Converts natural-language descriptions into generated visuals.
+- Generate images from text prompts.
+- OpenAI Image Generation API integration.
+- Supports `gpt-image-1`.
+- Converts natural-language descriptions into generated visuals.
 
 ### ⚡ 13. Performance & Reliability
 
-* Streamlit caching for expensive resources.
-* Cached LLM initialization.
-* Cached embedding models.
-* Persistent FAISS vector database.
-* Response-time tracking.
-* API rate-limit handling.
-* User-friendly error handling.
-* Retry handling for transient API failures.
-* Relevance/similarity filtering for retrieved content.
+- Streamlit caching for expensive resources.
+- Cached LLM initialization.
+- Cached embedding models.
+- Persistent FAISS vector database.
+- Response-time tracking.
+- API rate-limit handling.
+- Retry handling for temporary failures.
+- Short rate-limit cooldown handling.
+- Optional fallback model configuration.
+- User-friendly error handling.
+- Relevance filtering for retrieved content.
 
 ### 🔒 14. Privacy & Data Isolation
 
-* User-specific authentication.
-* User-specific conversations.
-* Session-based access control.
-* Passwords are never stored in plain text.
-* PBKDF2-SHA256 password hashing.
-* Sensitive API credentials stored through environment variables.
-* `.env` support for API credentials.
-* Separate conversation storage for users.
+- User-specific authentication.
+- User-specific conversations.
+- Session-based access control.
+- Passwords are never stored in plain text.
+- PBKDF2-SHA256 password hashing.
+- Sensitive API credentials stored through environment variables.
+- `.env` support for API credentials.
+- Separate conversation storage for users.
 
-### 🚀 15. AI Research Assistant Workflow
+---
 
-The application combines document understanding, web research, voice interaction, and AI generation into a single workflow.
+## 🏗️ Application Architecture
 
 ```text
-                    User
-                     │
-            ┌────────┴────────┐
-            │                 │
-           Chat             Voice
-            │                 │
-            └────────┬────────┘
-                     ↓
-              Query Processing
-                     ↓
-           Intelligent Query Routing
-                     │
-          ┌──────────┼──────────┐
-          │          │          │
-          ↓          ↓          ↓
-      Documents     Web        Both
-       Search      Search     Sources
-          │          │          │
-          └──────────┼──────────┘
-                     ↓
-                  Groq LLM
-                     ↓
-              AI Generated Answer
-                     ↓
-              Sources / References
+                     User
+                      |
+              +-------+-------+
+              |               |
+             Chat            Voice
+              |               |
+              +-------+-------+
+                      |
+                Query Processing
+                      |
+                  RAG Engine
+                      |
+             +--------+--------+
+             |                 |
+        Document Search    Web Search
+             |                 |
+             +--------+--------+
+                      |
+                   Groq LLM
+                      |
+               AI Generated Answer
+                      |
+               Sources / References
 ```
 
 ---
 
-## 🏗️ RAG Pipeline
+## 🧠 RAG Pipeline
 
 ```text
 Upload Documents
-       ↓
+       |
 Document Loading
-       ↓
+       |
 Text Extraction
-       ↓
+       |
 Text Chunking
-       ↓
+       |
 Hugging Face Embeddings
-       ↓
+       |
 FAISS Vector Database
-       ↓
+       |
 User Question
-       ↓
+       |
 Semantic Retrieval
-       ↓
+       |
 Relevant Context
-       ↓
+       |
 Groq LLM
-       ↓
+       |
 Grounded AI Answer
-       ↓
+       |
 Source References
 ```
 
@@ -276,26 +267,26 @@ Source References
 
 ```text
 Microphone
-    ↓
+    |
 Noise Calibration
-    ↓
+    |
 Voice Activity Detection
-    ↓
+    |
 Faster-Whisper
-    ↓
-Speech → Text
-    ↓
+    |
+Speech to Text
+    |
 Query / Command Detection
-    ↓
-┌───────────────┬────────────────┐
-│               │                │
-RAG Query     Web Search      Website Command
-│               │                │
-└───────────────┴────────────────┘
-        ↓
-    AI Response
-        ↓
-   Text-to-Speech
+    |
++----------------+----------------+
+|                |                |
+RAG Query     Web Search     Website Command
+|                |                |
++----------------+----------------+
+                 |
+             AI Response
+                 |
+            Text-to-Speech
 ```
 
 ---
@@ -303,52 +294,48 @@ RAG Query     Web Search      Website Command
 ## 🧰 Technology Stack
 
 ### Programming & UI
-
-* **Python**
-* **Streamlit**
+- Python
+- Streamlit
 
 ### AI & LLM
-
-* **Groq API**
-* **LangChain**
-* **Hugging Face Sentence Transformers**
-* **OpenAI Image Generation API**
+- Groq API
+- LangChain
+- Hugging Face Sentence Transformers
+- OpenAI Image Generation API
 
 ### RAG & Search
-
-* **FAISS**
-* **DuckDuckGo / DDGS**
-* **LangChain Document Processing**
+- FAISS
+- DuckDuckGo / DDGS
+- Tavily Search
+- Wikipedia
+- LangChain Document Processing
 
 ### Voice
-
-* **Faster-Whisper**
-* **RapidFuzz**
-* **SoundDevice**
-* **Voice Activity Detection**
+- Faster-Whisper
+- RapidFuzz
+- SoundDevice
+- Voice Activity Detection
 
 ### Text-to-Speech
-
-* **Edge TTS**
-* **pyttsx3**
+- Edge TTS
+- pyttsx3
 
 ### Authentication & Storage
-
-* **SQLite**
-* **PBKDF2-SHA256**
-* **Secure Session Tokens**
+- SQLite
+- PBKDF2-SHA256
+- Secure Session Tokens
+- JSON-based conversation storage
 
 ### Document Processing
-
-* **PyPDF**
-* **python-docx**
-* **Pandas**
-* **OpenPyXL**
-* **python-pptx**
+- PyPDF
+- python-docx
+- Pandas
+- OpenPyXL
+- python-pptx
+- LibreOffice (for legacy DOC conversion)
 
 ### Configuration
-
-* **python-dotenv**
+- python-dotenv
 
 ---
 
@@ -368,22 +355,23 @@ RAG Assistant/
 │
 ├── ingest.py                   # Document loading and preprocessing
 ├── rag.py                      # RAG functionality
-├── rag_engine.py               # Core retrieval and generation pipeline
+├── rag_engine.py               # Retrieval and generation pipeline
 ├── qa_handler.py               # Question-answering orchestration
 │
-├── analysis_report.py          # Document analysis/report generation
+├── analysis_report.py           # Document analysis/report generation
 │
-├── voice_assistant.py          # Voice assistant functionality
-├── tts.py                      # Text-to-speech utilities
+├── voice_assistant.py           # Voice assistant functionality
+├── tts.py                       # Text-to-speech utilities
 │
-├── image_generator.py          # AI image generation
+├── image_generator.py           # AI image generation
 │
-├── conversations/              # Per-user conversation data
-├── users.db                    # SQLite authentication database
+├── conversations/               # Per-user conversation data
+├── vectorstore/                 # FAISS vector database
+├── users.db                     # SQLite authentication database
 │
-├── requirements.txt            # Python dependencies
-├── .env                        # API credentials
-├── .gitignore                  # Git ignored files
+├── requirements.txt              # Python dependencies
+├── .env                          # API credentials (not committed)
+├── .gitignore                    # Git ignored files
 └── README.md
 ```
 
@@ -394,32 +382,28 @@ RAG Assistant/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/azamshahwaz/YOUR_REPOSITORY.git
+
 cd YOUR_REPOSITORY
 ```
 
+Replace `YOUR_REPOSITORY` with your actual GitHub repository name.
+
 ### 2. Create a Virtual Environment
 
-#### Windows
+**Windows**
 
 ```bash
 python -m venv rag_env
-```
-
-Activate the environment:
-
-```bash
 rag_env\Scripts\activate
 ```
 
-#### Linux / macOS
+**Linux / macOS**
 
 ```bash
 python3 -m venv rag_env
 source rag_env/bin/activate
 ```
-
----
 
 ### 3. Install Dependencies
 
@@ -427,7 +411,7 @@ source rag_env/bin/activate
 pip install -r requirements.txt
 ```
 
----
+For legacy `.doc` file conversion, install LibreOffice and ensure the `soffice` command is available in PATH.
 
 ### 4. Configure Environment Variables
 
@@ -435,14 +419,29 @@ Create a `.env` file in the project root:
 
 ```env
 GROQ_API_KEY=your_groq_api_key
+
+GROQ_MODEL=openai/gpt-oss-120b
+
+GROQ_FALLBACK_MODEL=
+
 OPENAI_API_KEY=your_openai_api_key
+
+TAVILY_API_KEY=your_tavily_api_key
 ```
 
-`OPENAI_API_KEY` is required only for the AI image-generation functionality.
+| Variable | Purpose |
+|---|---|
+| `GROQ_API_KEY` | Required for Groq LLM |
+| `GROQ_MODEL` | Primary Groq model |
+| `GROQ_FALLBACK_MODEL` | Optional fallback model |
+| `OPENAI_API_KEY` | Required for AI image generation |
+| `TAVILY_API_KEY` | Optional, for Tavily web search |
 
-> ⚠️ **Never commit `.env` or API keys to GitHub.**
+The fallback model must be available to your Groq account.
 
----
+If Tavily is not configured, the application can use its other available search providers.
+
+> Never commit `.env` or API keys to GitHub.
 
 ### 5. Run the Application
 
@@ -480,8 +479,6 @@ What are the key findings?
 Explain this document in simple terms.
 ```
 
----
-
 ### 🌐 Perform Web Research
 
 Ask questions such as:
@@ -490,13 +487,13 @@ Ask questions such as:
 What are the latest developments in this technology?
 ```
 
-If the required information is not available in the uploaded documents, the assistant can use web search.
+```text
+Explain the latest advancements in Generative AI.
+```
 
----
+If the required information is not available in uploaded documents, the assistant can use web search.
 
 ### 🎙️ Use Voice Commands
-
-You can interact with the assistant using voice commands:
 
 ```text
 Open YouTube
@@ -509,11 +506,7 @@ Open Naukri
 
 You can also ask document and research questions through voice.
 
----
-
 ### 💬 Use Chat Commands
-
-The same website-opening functionality is available through text chat:
 
 ```text
 Open YouTube
@@ -525,27 +518,27 @@ The assistant detects the command and opens the requested website.
 
 ---
 
-## 📊 Document Analysis
-
-The document analysis system can automatically identify and analyze different types of content.
-
-Example workflow:
+## 📊 Document Analysis Workflow
 
 ```text
 Upload Document
-       ↓
+       |
 Document Classification
-       ↓
-Content Analysis
-       ↓
-Information Extraction
-       ↓
-AI Summarization
-       ↓
+       |
+Content Extraction
+       |
+Chunking
+       |
+Individual Section Analysis
+       |
+Summary Aggregation
+       |
 Structured Analysis Report
-       ↓
+       |
 Download Report
 ```
+
+The analysis pipeline uses Groq LLMs to classify documents, analyze content, and generate structured reports.
 
 ---
 
@@ -560,10 +553,9 @@ users.db
 ```
 
 Stores:
-
-* User accounts
-* Hashed passwords
-* Authentication/session information
+- User accounts
+- Hashed passwords
+- Authentication/session information
 
 ### Conversation Storage
 
@@ -592,16 +584,16 @@ conversations/
 
 The authentication system includes:
 
-* PBKDF2-SHA256 password hashing
-* Unique password salts
-* Secure random session tokens
-* Password validation
-* Email validation
-* Session expiration
-* User-specific conversation storage
-* Environment-based API credentials
+- PBKDF2-SHA256 password hashing.
+- Unique password salts.
+- Secure random session tokens.
+- Password validation.
+- Email validation.
+- Session expiration.
+- User-specific conversation storage.
+- Environment-based API credentials.
 
-For production deployment, additional security measures such as HTTPS, secure cookie configuration, CSRF protection, centralized secret management and production-grade authentication should be implemented.
+For production deployment, additional security measures such as HTTPS, secure cookie configuration, CSRF protection, centralized secret management, and production-grade authentication should be implemented.
 
 ---
 
@@ -609,27 +601,35 @@ For production deployment, additional security measures such as HTTPS, secure co
 
 Users can export their conversations for offline use.
 
-Supported export formats include:
+Supported export formats:
 
-* PDF
-* TXT
+- PDF
+- TXT
 
 This allows users to save important research discussions and AI-generated responses.
 
 ---
 
-## ⚙️ Groq LLM
+## ⚙️ Groq LLM & API Reliability
 
-The application uses Groq-hosted LLMs for fast AI responses.
+The application uses Groq-hosted LLMs through LangChain's `ChatGroq` integration.
 
-Configured models include:
+### Model Configuration
 
-```text
-llama-3.3-70b-versatile
-llama-3.1-8b-instant
-```
+- Primary model: `openai/gpt-oss-120b` (default).
+- Optional fallback model: Configurable through environment variables.
+- Separate fast and strong LLM configurations.
+- Configurable output token limits.
 
-The model can be selected/configured depending on the task and API availability.
+### API Reliability
+
+- Handles Groq API rate-limit errors.
+- Retries temporary network/server errors.
+- Supports short rate-limit cooldown handling.
+- Avoids repeated retries when daily quota is exhausted.
+- Optional fallback model support.
+
+**Important:** Groq rate limits can depend on requests per minute, tokens per minute, requests per day, and tokens per day. Retry handling does not guarantee that an exhausted daily quota can be bypassed.
 
 ---
 
@@ -637,63 +637,29 @@ The model can be selected/configured depending on the task and API availability.
 
 FAISS is used for efficient semantic similarity search.
 
-The process is:
+The process:
 
 ```text
 Documents
-    ↓
+    |
 Chunks
-    ↓
+    |
 Embeddings
-    ↓
+    |
 FAISS Index
-    ↓
+    |
 Similarity Search
-    ↓
+    |
 Relevant Context
 ```
 
-This enables the assistant to retrieve the most relevant document content before generating an answer.
-
----
-
-## 🔄 Query Routing Logic
-
-The assistant can determine whether a query requires:
-
-### 📄 Document Search
-
-Used when the answer should come from uploaded documents.
-
-```text
-"What is the conclusion of this research paper?"
-```
-
-### 🌐 Web Search
-
-Used when external/current information is required.
-
-```text
-"What are the latest developments in AI?"
-```
-
-### 🔄 Document + Web
-
-Used when both uploaded content and external information are useful.
-
-```text
-"Compare the technology in my document with the latest developments."
-```
-
-### 🤖 Direct LLM
-
-Used for general questions that don't require document or web retrieval.
+This enables the assistant to retrieve relevant document content before generating an answer.
 
 ---
 
 ## 🧪 Troubleshooting
 
-### Missing API Key
+### 1. Missing Groq API Key
 
 Make sure your `.env` file contains:
 
@@ -701,17 +667,33 @@ Make sure your `.env` file contains:
 GROQ_API_KEY=your_groq_api_key
 ```
 
-For image generation:
+Restart Streamlit after modifying `.env`.
+
+### 2. Groq API Rate Limit
+
+If the application displays a rate-limit error:
+
+1. Check your Groq account usage.
+2. Verify whether RPM, TPM, RPD, or TPD has been exceeded.
+3. Wait for the applicable cooldown or quota reset.
+4. Check whether the configured fallback model is available.
+5. Reduce unnecessary prompt context and output tokens if needed.
+
+Useful resources:
+
+- [Groq Console](https://console.groq.com/)
+- [Groq Usage](https://console.groq.com/usage)
+- [Groq Rate Limits Documentation](https://console.groq.com/docs/rate-limits)
+
+### 3. Missing OpenAI API Key
+
+For image generation, configure:
 
 ```env
 OPENAI_API_KEY=your_openai_api_key
 ```
 
-Restart Streamlit after modifying `.env`.
-
----
-
-### Dependency Issues
+### 4. Dependency Issues
 
 Make sure the virtual environment is activated:
 
@@ -725,9 +707,7 @@ Then reinstall dependencies:
 pip install -r requirements.txt
 ```
 
----
-
-### Voice Assistant Issues
+### 5. Voice Assistant Issues
 
 Ensure the required voice dependencies are installed:
 
@@ -737,9 +717,7 @@ pip install faster-whisper rapidfuzz sounddevice
 
 Additional system-level audio dependencies may be required depending on the operating system.
 
----
-
-### FAISS / Vector Store Issues
+### 6. FAISS / Vector Store Issues
 
 If document retrieval is not working:
 
@@ -748,38 +726,46 @@ If document retrieval is not working:
 3. Rebuild the vector store if required.
 4. Check that the embedding dependencies are installed correctly.
 
+### 7. DOC File Conversion Issues
+
+Legacy `.doc` files require LibreOffice.
+
+Make sure LibreOffice is installed and the `soffice` command is available in PATH.
+
 ---
 
 ## 🔮 Future Development
 
 A separate backend architecture is also being developed to evolve this Streamlit application into a more scalable system.
 
-Planned architecture:
+### Planned Architecture
 
 ```text
 Frontend
-   ↓
+   |
 FastAPI Backend
-   ↓
+   |
 PostgreSQL
-   ↓
+   |
 pgvector
-   ↓
+   |
 RAG / AI Services
 ```
 
 Potential improvements include:
 
-* FastAPI backend
-* PostgreSQL database
-* SQLAlchemy
-* Alembic migrations
-* pgvector-based vector search
-* Dedicated frontend
-* Production-grade authentication
-* Scalable deployment
-* Improved document processing
-* Advanced retrieval and reranking
+- FastAPI backend.
+- PostgreSQL database.
+- SQLAlchemy.
+- Alembic migrations.
+- pgvector-based vector search.
+- Dedicated frontend.
+- Production-grade authentication.
+- Scalable deployment.
+- Improved document processing.
+- Advanced retrieval and reranking.
+- Better LLM fallback strategies.
+- Improved API usage monitoring.
 
 ---
 
@@ -789,36 +775,37 @@ Potential improvements include:
 ✓ Multi-format document processing
 ✓ Multi-document RAG
 ✓ Semantic document search
-✓ Intelligent query routing
+✓ Document-grounded question answering
 ✓ Web research
+✓ Intelligent document-to-web fallback
 ✓ Source-aware answers
 ✓ AI document analysis
+✓ Automatic document classification
+✓ Structured analysis reports
 ✓ Persistent private chat history
 ✓ PDF/TXT conversation export
 ✓ Secure authentication
-✓ Voice-based Q&A
+✓ Voice-based question answering
 ✓ Voice command support
-✓ Website launcher through voice & chat
+✓ Website launcher through voice and chat
 ✓ Text-to-speech
 ✓ AI image generation
 ✓ FAISS vector search
+✓ Hugging Face embeddings
 ✓ Groq LLM integration
 ✓ API rate-limit handling
+✓ Optional fallback model configuration
 ```
 
 ---
 
-## 📜 License
+## 👨‍💻 Author
 
-This is a **personal/academic project** and currently does not specify an open-source license.
+**Shahwaz Azam**
 
----
-
-
-## ⭐ Support
-
-If you find this project useful or interesting, consider giving the repository a ⭐ on GitHub.
+- GitHub: https://github.com/azamshahwaz
+- LinkedIn: https://www.linkedin.com/in/shahwaz-azam
 
 ---
 
-> **RAG Assistant — Chat with your documents, research the web, and interact with AI using text or voice.**
+**Built with Python, Streamlit, LangChain, FAISS, Hugging Face, and Groq.**
